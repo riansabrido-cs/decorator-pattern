@@ -36,28 +36,3 @@ classDiagram
     CoffeeDecorator <|-- CaramelSyrup
 ```
 
-## Components
-
-| Role | Class | Notes |
-|---|---|---|
-| Component interface | `Coffee` | `getDescription()`, `getCost()` |
-| Concrete component | `BlackCoffee` | ₱100.00 |
-| Decorator abstraction | `CoffeeDecorator` | Holds the wrapped `Coffee` |
-| Concrete decorator | `Milk` | +₱25.00 |
-| Concrete decorator | `CaramelSyrup` | +₱40.00 |
-
-## Run
-
-```
-javac *.java
-java Main
-```
-
-## Sample Output
-
-```
-Black Coffee -> ₱100.00
-Black Coffee, Milk -> ₱125.00
-Black Coffee, Milk, Caramel Syrup -> ₱165.00
-Black Coffee, Caramel Syrup, Caramel Syrup -> ₱180.00
-```
